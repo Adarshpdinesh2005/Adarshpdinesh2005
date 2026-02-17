@@ -1,5 +1,6 @@
-🚀 Adarsh P
 <div align="center">
+ ADARSH P
+
 Full Stack Software Developer
 
 React • Python • Django • APIs • Databases
