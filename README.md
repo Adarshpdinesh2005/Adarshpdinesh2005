@@ -1,85 +1,103 @@
-<div align="center">
- ADARSH P
+<img align="center" alt="Banner" src="https://user-images.githubusercontent.com/22107794/139580686-887df369-edb8-4bc8-b607-4fbf6d7e4866.gif"/>
 
-Full Stack Software Developer
+<h1 align="left">
+  <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="28" />
+  Hi, I'm <strong>Adarsh </strong>
+</h1>
 
-React • Python • Django • APIs • Databases
+<h3>Full Stack Developer |  Python </h3>
 
-Building scalable web applications with clean architecture and modern engineering practices.
+<div align="left">
+  <img align="right" width="350" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" />
 
-</div>
- About Me
+  <p>
+    I'm a full-stack developer who loves turning ideas into smooth, functional, and visually engaging digital experiences.  
+    From sleek UIs to scalable APIs, I build digital products that feel fast, intuitive, and enjoyable.
+  </p>
 
- -Full Stack Developer focused on end-to-end application development
+  <p>
+    <img src="https://img.shields.io/badge/🌍_India-1e1e2e?style=for-the-badge" />
+    <a href="mailto:adarshpdinesh333@gmail.com"><img src="https://img.shields.io/badge/📧_adarshpdinesh333@gmail.com-1e1e2e?style=for-the-badge" /></a>
+   
+  </p>
 
-- Strong in React (Hooks, SPA architecture, API integration)
+<h3>🌐 Socials</h3>
+  
+<p align="left">
+  
 
-- Backend development with Python & Django
+  
 
-- Experience with relational databases & CRUD operations
+  <a href="https://github.com/Adarshpdinesh2005">
+    <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logoColor=white" />
+  </a>
 
-- Constantly improving problem-solving & system design fundamentals
+  <a href="https://www.instagram.com/adh.harshh/">
+    <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logoColor=white" />
+  </a>
 
-- Growth-oriented mindset with focus on clean, production-ready code
+  <a href="https://www.linkedin.com/in/adarshpdinesh">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white" />
+  </a>
 
-🛠 Tech Stack
- Frontend
-
--React.js • JavaScript (ES6+) • HTML5 • CSS3 • Responsive Design • SASS
-
- Backend
-
--Python • Django • RESTful APIs • MVC Architecture
-
-🗄 Database
-
--MySQL • SQL Queries • Schema Design
-
-🧰 Tools
-
-Git • GitHub • VS Code • Chrome DevTools
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Adarshpdinesh2005&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Adarshpdinesh2005&layout=compact&theme=radical)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Adarshpdinesh2005&theme=radical)
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Adarshpdinesh2005&theme=react-dark)
-
-🏆 Developer Mindset
-
--Clean Code > Quick Code
-
--Architecture > Chaos
-
--Consistency > Motivation
-
--Learning Daily > Staying Comfortable
-
-📌 Featured Project
-
-🔹 Votte – Digital Voting System
-
-Secure web application built using Django & MySQL
-✔ Authentication & Role-Based Access
-✔ CRUD Operations
-✔ Structured MVC Architecture
-✔ API Integration
-
-🎯 2026 Goals
-
-Master Advanced React Patterns
-
-Deep Dive into Backend Optimization
-
-Build Production-Grade Full Stack Projects
-
-Contribute to Open Source
-
-🤝 Connect With Me
-
-🔗 LinkedIn: https://www.linkedin.com/in/your-link
-
-📧 Email: adarshpdinesh333@gmail.com
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&size=25&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;React+%7C+Python+%7C+Django;Building+Scalable+Web+Applications;Always+Learning+Always+Improving" />
+ 
 </p>
+
+
+  <img src="https://komarev.com/ghpvc/?username=Midhun-Nk&style=flat-square&color=blue" alt="Profile Visit"/>
+</div>
+
+<br clear="all" />
+
+
+## 🛠️ Skills
+<p align="center">
+<table>
+<tr>
+<td width="50%" align="center">
+<h3>💻 Programming Languages</h3>
+
+ <img src="https://skillicons.dev/icons?i=html,css,js,python,c" />
+<br/><br/>
+
+</td>
+
+<td width="50%" align="center">
+   <h3>📚 Frameworks & Libraries</h3>
+<img src="https://skillicons.dev/icons?i=react,django,tailwind,bootstrap" />
+</td>
+
+
+
+</tr>
+<tr>
+<td width="50%" align="center">
+  <h3>🗄️ Databases</h3>
+    <img src="https://skillicons.dev/icons?i=mysql" />
+<br/><br/>
+
+</td>
+
+<td width="50%" align="center">
+    <h3>🧰 Tools & Platforms</h3>
+    <img src="https://skillicons.dev/icons?i=git,figma,vscode" />
+</td>
+</tr>
+</table>
+</p>
+
+
+
+
+
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=Adarshpdinesh2005&theme=dark&hide_border=true" alt="Streak" />
+</div>
+
+---
+
+
